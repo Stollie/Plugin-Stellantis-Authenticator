@@ -5,5 +5,14 @@
   "pageNoCode": { "message": "Geen code gevonden. Kies in Home Assistant de manual-modus, open de login-link die daar staat en log in; deze pagina opent dan vanzelf." },
   "pageHint": { "message": "Plak hem in de stap ‘manual mode’ van de setup van “Stellantis Vehicles”. De code werkt maar één keer en verloopt binnen enkele minuten; lukt het niet, log dan opnieuw in." },
   "copy": { "message": "Code kopiëren" },
-  "copied": { "message": "Gekopieerd ✓" }
+  "copied": { "message": "Gekopieerd ✓" },
+  "pageIntroHandoff": { "message": "Je bent ingelogd. Home Assistant op dit adres vraagt om de login:" },
+  "handoffWarning": { "message": "Stuur hem alleen als dit je eigen Home Assistant is. Wie deze code krijgt, kan je voertuigaccount gebruiken." },
+  "sendAlways": { "message": "Altijd naar dit adres sturen" },
+  "sendOnce": { "message": "Eén keer sturen" },
+  "pageHintHandoff": { "message": "Of kopieer de code en plak hem in de stap ‘manual mode’. De code werkt maar één keer en verloopt binnen enkele minuten." },
+  "optionsTitle": { "message": "Goedgekeurde Home Assistant-adressen" },
+  "optionsIntro": { "message": "Na een login die Home Assistant startte, gaat de code zonder vragen naar deze adressen." },
+  "optionsEmpty": { "message": "Nog geen adressen goedgekeurd." },
+  "optionsForget": { "message": "Vergeten" }
 }

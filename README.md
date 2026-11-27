@@ -36,10 +36,20 @@ Firefox removes temporary add-ons when it closes. Load it again just before you 
 
 Use a computer. On a phone with the brand app installed, the app intercepts the login redirect.
 
+### Automatic hand-off to Home Assistant
+With a Stellantis Vehicles version that has the option **Use the Login Helper browser extension**, you don't need to copy anything:
+
+1. In the setup, check **Use the Login Helper browser extension**. A new tab opens with the login page.
+2. Log in as usual.
+3. The first time, the code page shows your Home Assistant address and asks whether to send the login there. Click **Always send to this address** or **Send once**. Only do this for your own Home Assistant.
+4. The tab shows "Login complete" and the setup continues by itself. Next time, an approved address gets the code without asking.
+
+Home Assistant puts its own address, as your browser sees it, into a signed `state` in the login link. The login server returns that `state` with the code. The extension only sends to `/api/stellantis_vehicles/oauth_callback` on an http(s) address you approved, and Home Assistant checks the signature. You can remove approved addresses on the extension's options page.
+
 ## Privacy
 - You type your password only on the official Stellantis page. The extension never sees it.
 - It can only access the five `idpcvs.*` login domains, and it reads only the redirect address that holds the code.
-- It does not store or log anything and sends nothing anywhere. See [PRIVACY.md](PRIVACY.md).
+- It stores only the Home Assistant addresses you approved, in the browser. It never stores or logs a code, and it sends a code only to a Home Assistant address you approved. See [PRIVACY.md](PRIVACY.md).
 
 ## Development
 - `npm test` (or `node --test`): tests for the redirect parser.
@@ -65,7 +75,9 @@ Download de zip via [Releases](https://github.com/nomnomnomnl/Plugin-Stellantis-
 2. Open de login-link uit die stap en log in.
 3. Klik op **Code kopiëren** en plak de code in het veld.
 
-Je wachtwoord typ je alleen op de officiële pagina. De extensie slaat niets op en verstuurt niets.
+Met de optie **Gebruik de Login Helper browserextensie** in de setup hoef je niets te kopiëren. De eerste keer vraagt de extensie of hij de login naar je Home Assistant-adres mag sturen; keur alleen je eigen Home Assistant goed. Daarna gaat de setup vanzelf verder.
+
+Je wachtwoord typ je alleen op de officiële pagina. De extensie bewaart alleen de Home Assistant-adressen die je goedkeurde, en stuurt een code alleen naar zo'n adres.
 
 ### Licentie
 [MIT](LICENSE) © 2026 nomnomnomnl

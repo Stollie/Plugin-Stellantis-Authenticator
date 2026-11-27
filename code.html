@@ -15,17 +15,27 @@
     p.hint { color: var(--muted); font-size: .9rem; }
     footer { margin-top: 32px; color: var(--muted); font-size: .85rem; }
     footer a { color: var(--accent); }
+    #handoff { margin-bottom: 24px; }
+    #origin { display: block; background: var(--box); padding: 12px; border-radius: 8px; word-break: break-all; font-family: ui-monospace, monospace; font-weight: 600; }
+    p.warning { color: #c62828; }
+    @media (prefers-color-scheme: dark) { p.warning { color: #ef9a9a; } }
+    button.secondary { background: transparent; color: var(--fg); border: 1px solid var(--muted); margin-left: 8px; }
   </style>
 </head>
 <body>
   <main>
     <h1 id="title"></h1>
     <p id="intro"></p>
+    <section id="handoff" hidden>
+      <code id="origin"></code>
+      <p class="warning" id="handoffWarning"></p>
+      <button id="sendAlways" type="button"></button><button id="sendOnce" type="button" class="secondary"></button>
+    </section>
     <code id="code" hidden></code>
     <button id="copy" type="button" hidden></button>
     <p class="hint" id="hint"></p>
     <footer>nomnomnomnl · <a href="https://github.com/nomnomnomnl/Plugin-Stellantis-Authenticator" target="_blank" rel="noopener">GitHub</a></footer>
   </main>
-  <script src="code.js"></script>
+  <script type="module" src="code.js"></script>
 </body>
 </html>

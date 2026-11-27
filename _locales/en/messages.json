@@ -5,5 +5,14 @@
   "pageNoCode": { "message": "No code found. In Home Assistant, choose manual mode, open the login link shown there and log in; this page then opens by itself." },
   "pageHint": { "message": "Paste it in the “Stellantis Vehicles” setup, manual mode step. The code works only once and expires within minutes; if it fails, log in again." },
   "copy": { "message": "Copy code" },
-  "copied": { "message": "Copied ✓" }
+  "copied": { "message": "Copied ✓" },
+  "pageIntroHandoff": { "message": "You are logged in. Home Assistant at this address asks for the login:" },
+  "handoffWarning": { "message": "Only send it if this is your own Home Assistant. Whoever gets this code can use your vehicle account." },
+  "sendAlways": { "message": "Always send to this address" },
+  "sendOnce": { "message": "Send once" },
+  "pageHintHandoff": { "message": "Or copy the code and paste it in the manual mode step. The code works only once and expires within minutes." },
+  "optionsTitle": { "message": "Approved Home Assistant addresses" },
+  "optionsIntro": { "message": "After a login that Home Assistant started, the code is sent to these addresses without asking." },
+  "optionsEmpty": { "message": "No addresses approved yet." },
+  "optionsForget": { "message": "Forget" }
 }
